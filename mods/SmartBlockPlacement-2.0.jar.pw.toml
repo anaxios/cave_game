@@ -1,0 +1,8 @@
+name = "SmartBlockPlacement-2.0.jar"
+filename = "SmartBlockPlacement-2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WVehudAZ/versions/OjOphpLn/SmartBlockPlacement-2.0.jar"
+hash-format = "sha1"
+hash = "558df4ed3290da12c51ad1dd1e06978f0d36d979"

@@ -1,0 +1,8 @@
+name = "chat_heads-0.15.2-neoforge-1.21.jar"
+filename = "chat_heads-0.15.2-neoforge-1.21.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/tTKkTWZ7/chat_heads-0.15.2-neoforge-1.21.jar"
+hash-format = "sha1"
+hash = "86abc08fbfa8eb3e2a41aa4403a6bd52543ea665"

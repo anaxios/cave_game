@@ -1,0 +1,8 @@
+name = "toomanyrecipeviewers-0.8.1+mc.21.1.jar"
+filename = "toomanyrecipeviewers-0.8.1+mc.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yFypjcfd/versions/F3IEYxMJ/toomanyrecipeviewers-0.8.1%2Bmc.21.1.jar"
+hash-format = "sha1"
+hash = "4f349431752b0881f900a52475de494de5d83f53"

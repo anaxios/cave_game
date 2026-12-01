@@ -1,0 +1,8 @@
+name = "sliceanddice-forge-4.2.4.jar"
+filename = "sliceanddice-forge-4.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GmjmRQ0A/versions/tyVnEa75/sliceanddice-forge-4.2.4.jar"
+hash-format = "sha1"
+hash = "13d8835813b3851d4818c59ec8f7124e4a826c14"

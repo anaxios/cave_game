@@ -1,0 +1,8 @@
+name = "eg-inventory-blur-1.0.1.jar"
+filename = "eg-inventory-blur-1.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/lTS6nyFs/versions/qVIg25NN/eg-inventory-blur-1.0.1.jar"
+hash-format = "sha1"
+hash = "963375177fc0c191446b89cf5785c42067785baf"

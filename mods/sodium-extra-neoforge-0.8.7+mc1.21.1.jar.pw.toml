@@ -1,0 +1,8 @@
+name = "sodium-extra-neoforge-0.8.7+mc1.21.1.jar"
+filename = "sodium-extra-neoforge-0.8.7+mc1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/hXez7Tlk/sodium-extra-neoforge-0.8.7%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "5f17ccb47f77d498c36d3179c8ca3f320a7f50e3"

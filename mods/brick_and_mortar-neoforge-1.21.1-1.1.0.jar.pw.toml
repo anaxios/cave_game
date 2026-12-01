@@ -1,0 +1,8 @@
+name = "brick_and_mortar-neoforge-1.21.1-1.1.0.jar"
+filename = "brick_and_mortar-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ntRJD9NS/versions/fY5ANmQJ/brick_and_mortar-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha1"
+hash = "52187c0293d0a106c70bf96ae89a612941dd47f6"

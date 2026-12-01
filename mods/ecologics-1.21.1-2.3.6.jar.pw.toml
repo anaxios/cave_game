@@ -1,0 +1,8 @@
+name = "ecologics-1.21.1-2.3.6.jar"
+filename = "ecologics-1.21.1-2.3.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NCKpPR0Z/versions/ml3dpcRE/ecologics-1.21.1-2.3.6.jar"
+hash-format = "sha1"
+hash = "4b0588f0abb229b74dc9fef145487c6912a389e4"

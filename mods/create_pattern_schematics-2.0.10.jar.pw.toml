@@ -1,0 +1,8 @@
+name = "create_pattern_schematics-2.0.10.jar"
+filename = "create_pattern_schematics-2.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cpqKG67r/versions/VSJhIkG2/create_pattern_schematics-2.0.10.jar"
+hash-format = "sha1"
+hash = "e3dea574c3b3d590444796a42e8f7456280b1063"

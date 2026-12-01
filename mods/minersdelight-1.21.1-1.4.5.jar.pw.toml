@@ -1,0 +1,8 @@
+name = "minersdelight-1.21.1-1.4.5.jar"
+filename = "minersdelight-1.21.1-1.4.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qMxbM4BQ/versions/YUHbwbgQ/minersdelight-1.21.1-1.4.5.jar"
+hash-format = "sha1"
+hash = "9361a43c3b2cfeda977d34a28e25a6e089465dcc"

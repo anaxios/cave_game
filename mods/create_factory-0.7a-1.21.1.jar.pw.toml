@@ -1,0 +1,8 @@
+name = "create_factory-0.7a-1.21.1.jar"
+filename = "create_factory-0.7a-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j6Zt3N7W/versions/8RgwHaKI/create_factory-0.7a-1.21.1.jar"
+hash-format = "sha1"
+hash = "e01ca3c74453165c6914e3c655969543aaad0063"

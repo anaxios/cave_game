@@ -1,0 +1,8 @@
+name = "connectiblechains-neoforge-1.21.1-2.1.0.jar"
+filename = "connectiblechains-neoforge-1.21.1-2.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/k6pnsqqp/connectiblechains-neoforge-1.21.1-2.1.0.jar"
+hash-format = "sha1"
+hash = "afcd6e2e0ee9ad396de2a056fa16d4f156afe565"

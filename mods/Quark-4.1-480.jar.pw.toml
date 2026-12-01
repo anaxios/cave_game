@@ -1,0 +1,8 @@
+name = "Quark-4.1-480.jar"
+filename = "Quark-4.1-480.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qnQsVE2z/versions/hMLnxKZx/Quark-4.1-480.jar"
+hash-format = "sha1"
+hash = "a17e252b74b28045602478cb3ada804239c15c2c"

@@ -1,0 +1,8 @@
+name = "sable-neoforge-1.21.1-2.0.1.jar"
+filename = "sable-neoforge-1.21.1-2.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/T9PomCSv/versions/znvYZcVX/sable-neoforge-1.21.1-2.0.1.jar"
+hash-format = "sha1"
+hash = "1206068f3fba44d2df87509ddc3921b10379f8b5"

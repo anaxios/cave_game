@@ -1,0 +1,8 @@
+name = "FA+Objects-v2.1.1.zip"
+filename = "FA+Objects-v2.1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/23O9JVMV/versions/Qf2NGZhY/FA%2BObjects-v2.1.1.zip"
+hash-format = "sha1"
+hash = "dd7adf0e8bdf4d9e4509476156b6d3b2687635ca"

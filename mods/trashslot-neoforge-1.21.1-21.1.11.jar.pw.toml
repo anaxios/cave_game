@@ -1,0 +1,8 @@
+name = "trashslot-neoforge-1.21.1-21.1.11.jar"
+filename = "trashslot-neoforge-1.21.1-21.1.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vRYk0bv7/versions/HY8Ybozd/trashslot-neoforge-1.21.1-21.1.11.jar"
+hash-format = "sha1"
+hash = "ce09d0128e6a7d225e731e1307f9c1deddac209a"

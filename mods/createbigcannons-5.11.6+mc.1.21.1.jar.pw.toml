@@ -1,0 +1,8 @@
+name = "createbigcannons-5.11.6+mc.1.21.1.jar"
+filename = "createbigcannons-5.11.6+mc.1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GWp4jCJj/versions/Xd4DDnph/createbigcannons-5.11.6%2Bmc.1.21.1.jar"
+hash-format = "sha1"
+hash = "b209fe9879b27e74b742db9127a1b88d49323abe"

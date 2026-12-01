@@ -1,0 +1,8 @@
+name = "Kiwi-1.21.1-NeoForge-15.8.4.jar"
+filename = "Kiwi-1.21.1-NeoForge-15.8.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/Zr2eBMyy/Kiwi-1.21.1-NeoForge-15.8.4.jar"
+hash-format = "sha1"
+hash = "6bbbf8c03a896b13f9d1b71b4d7261904637c7ef"

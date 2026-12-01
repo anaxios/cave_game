@@ -1,0 +1,8 @@
+name = "smart_bounds-1.0.0.jar"
+filename = "smart_bounds-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kSok4DxT/versions/HXviiJ3I/smart_bounds-1.0.0.jar"
+hash-format = "sha1"
+hash = "9d271d70b1d2870d5c232e71e2923abaac3a6767"

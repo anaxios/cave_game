@@ -1,0 +1,8 @@
+name = "asynclogger-1.1.4+1.21.1-neoforge.jar"
+filename = "asynclogger-1.1.4+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zvNzKfGF/versions/TtdaR17N/asynclogger-1.1.4%2B1.21.1-neoforge.jar"
+hash-format = "sha1"
+hash = "b89a6aea55b79791f2d190f775cd3fda945a5f84"

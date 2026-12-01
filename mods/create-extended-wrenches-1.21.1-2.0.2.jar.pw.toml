@@ -1,0 +1,8 @@
+name = "create-extended-wrenches-1.21.1-2.0.2.jar"
+filename = "create-extended-wrenches-1.21.1-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/WNRCHiE5/versions/g0PyoRas/create-extended-wrenches-1.21.1-2.0.2.jar"
+hash-format = "sha1"
+hash = "fbb77bc688c8ec0d9d2bccb6e6e31b0b8600a927"

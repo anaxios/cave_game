@@ -1,0 +1,8 @@
+name = "Updating World Icon-neoforge-1.21.1-1.0.1.jar"
+filename = "Updating World Icon-neoforge-1.21.1-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZlX3EVmE/versions/qEFip2XZ/Updating%20World%20Icon-neoforge-1.21.1-1.0.1.jar"
+hash-format = "sha1"
+hash = "e90ca730151365b1a286759e7824eac6a7536d08"

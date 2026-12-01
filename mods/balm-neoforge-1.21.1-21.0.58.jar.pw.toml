@@ -1,0 +1,8 @@
+name = "balm-neoforge-1.21.1-21.0.58.jar"
+filename = "balm-neoforge-1.21.1-21.0.58.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MBAkmtvl/versions/3XiinKbh/balm-neoforge-1.21.1-21.0.58.jar"
+hash-format = "sha1"
+hash = "47b6dbe51693d5a2b3eac15c6322f357de365f15"

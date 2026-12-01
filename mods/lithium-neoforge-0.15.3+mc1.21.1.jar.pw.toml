@@ -1,0 +1,8 @@
+name = "lithium-neoforge-0.15.3+mc1.21.1.jar"
+filename = "lithium-neoforge-0.15.3+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gvQqBUqZ/versions/RXHf27Wv/lithium-neoforge-0.15.3%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "9fd5fa9076044180ae7f51672de74669196ec72e"

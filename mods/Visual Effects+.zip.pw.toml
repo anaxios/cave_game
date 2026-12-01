@@ -1,0 +1,8 @@
+name = "Visual Effects+.zip"
+filename = "Visual Effects+.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZyZknBVG/versions/gIXEMDhD/Visual%20Effects%2B.zip"
+hash-format = "sha1"
+hash = "77c0701e2bf82d7a0c8955c384329a64f5f22014"

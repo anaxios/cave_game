@@ -1,0 +1,8 @@
+name = "create-cardboarded-conveynience-1.21.1-neoforge-1.0.0.jar"
+filename = "create-cardboarded-conveynience-1.21.1-neoforge-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dWU6xUnj/versions/DkktDPvc/create-cardboarded-conveynience-1.21.1-neoforge-1.0.0.jar"
+hash-format = "sha1"
+hash = "256fe6ac5d936ef68b8edfe8298fcb5a9d2f32fc"

@@ -1,0 +1,8 @@
+name = "smarterfarmers-1.21-2.2.4-neoforge.jar"
+filename = "smarterfarmers-1.21-2.2.4-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Bh6ZOMvp/versions/odppGdXf/smarterfarmers-1.21-2.2.4-neoforge.jar"
+hash-format = "sha1"
+hash = "49e58b648cfe1e5d6623b1b2c3ce5aca0b8c08df"

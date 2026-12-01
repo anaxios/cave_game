@@ -1,0 +1,8 @@
+name = "statuseffectbars-1.21.1-NeoForge-1.0.2.jar"
+filename = "statuseffectbars-1.21.1-NeoForge-1.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TxIuhIFo/versions/PPVE16f7/statuseffectbars-1.21.1-NeoForge-1.0.2.jar"
+hash-format = "sha1"
+hash = "bc2d624a831126bb00032d53ca0211d026e95682"

@@ -1,0 +1,8 @@
+name = "AsyncParticles-21.1.0b-beta.2+1.21.1.jar"
+filename = "AsyncParticles-21.1.0b-beta.2+1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/c3onkd5k/versions/bEN52IuM/AsyncParticles-21.1.0b-beta.2%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "6b5ac26391c0e6f6e49f9a800e44f355f6281fa8"

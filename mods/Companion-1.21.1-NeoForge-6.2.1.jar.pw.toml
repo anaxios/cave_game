@@ -1,0 +1,8 @@
+name = "Companion-1.21.1-NeoForge-6.2.1.jar"
+filename = "Companion-1.21.1-NeoForge-6.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4w0EzGRW/versions/6xRYHfEK/Companion-1.21.1-NeoForge-6.2.1.jar"
+hash-format = "sha1"
+hash = "2e0f5178baabab6534cbf8159ab000ccbfbbd631"
