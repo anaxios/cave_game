@@ -3690,6 +3690,11 @@ hash = "68599d71192264b6fa651d5a2702594a2c256c262ae31301e5fb7971bbd2642b"
 metafile = true
 
 [[files]]
+file = "mods/ping-wheel.pw.toml"
+hash = "650330109d21831664d2ff597c7a90200eda69a1efaca4e9b0b6b6297ac3c364"
+metafile = true
+
+[[files]]
 file = "mods/polytone-neoforge-1.21-3.7.1.jar.pw.toml"
 hash = "43feb858d6396abb16d5de8a401625029040fcd87927ee7c6033b213260644b2"
 metafile = true
