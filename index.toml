@@ -3600,6 +3600,11 @@ hash = "26354c23facaad5586033ba735933477be6805cb0e83f50022939e1eba75c92f"
 metafile = true
 
 [[files]]
+file = "mods/jade.pw.toml"
+hash = "4de3e4a1a49e332c1ad313283e0403c4273b628d634c17a9ff0c9da3d6b67f9a"
+metafile = true
+
+[[files]]
 file = "mods/konkrete_neoforge_1.9.9_MC_1.21.jar.pw.toml"
 hash = "a6fe44278981de3819e591352845252a1cb08b97afe8a21886168c5fbf6df23e"
 metafile = true
