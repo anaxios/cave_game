@@ -3451,6 +3451,11 @@ hash = "84e04b295d48787a6482a578f603370df798c9ef0df1c2de95c1ab1a2ae2c01b"
 metafile = true
 
 [[files]]
+file = "mods/create-food.pw.toml"
+hash = "2dfd75dc868b7f72dea38cc4df954886a62fe3652ab90afdedc0031ce7372a01"
+metafile = true
+
+[[files]]
 file = "mods/create-shufflefilter-2.1.0-neo.jar.pw.toml"
 hash = "1f75d23068f7201e27f0daca204017cc15b2e59b926000a805b1221e446f6cf5"
 metafile = true
