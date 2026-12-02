@@ -3077,6 +3077,10 @@ file = "from-csv.ps1"
 hash = "a50ac236591768a6aa0a5dc841ca4869498cad11e4a5375113f264ddce13388b"
 
 [[files]]
+file = "modlist.txt"
+hash = "bbc0b694d31e847841ca3f40485a511dbdfc35a6fe3d74ef06812f911611aa98"
+
+[[files]]
 file = "modrinth_project_links.csv"
 hash = "9b12745eee2a72b86e101dfe3d496af4c40071bffaa3ce9ea98132e6d6871a89"
 
@@ -3807,7 +3811,7 @@ metafile = true
 
 [[files]]
 file = "mods/statuseffectbars-1.21.1-NeoForge-1.0.2.jar.pw.toml"
-hash = "8d019e820b355eb850f710a9912b76f8584fb0a71de0cda10b60b8d9b7039710"
+hash = "3287a29dcb075b83d5b375b85f1892b3c311e667411df12a15feb67f24b7c0c6"
 metafile = true
 
 [[files]]
