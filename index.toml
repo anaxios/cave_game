@@ -3073,6 +3073,10 @@ file = "create_mod_and_addons.csv"
 hash = "bd73593f33435a92b2a34d783827df7e4bf97422021f68362cd0c5e52c691606"
 
 [[files]]
+file = "dependencies.ps1"
+hash = "9ecd62f60f82ca6fb7bf03310d9ee0d020df37bad6a69b8a40a2418957858336"
+
+[[files]]
 file = "from-csv.ps1"
 hash = "a50ac236591768a6aa0a5dc841ca4869498cad11e4a5375113f264ddce13388b"
 
@@ -3660,18 +3664,8 @@ hash = "3712d5ae2cd2cc9c0e808dd8d4fbcccace7b1a3dc3ab484ae7384f553b938e7b"
 metafile = true
 
 [[files]]
-file = "mods/more_sounds-1.21.x-0.3.0-beta.jar.pw.toml"
-hash = "841b0228a787399e0ee002dd913ca262f7327bdfac6825e88c669d862f77c310"
-metafile = true
-
-[[files]]
 file = "mods/moreculling-neoforge-1.21.1-1.0.8.jar.pw.toml"
 hash = "655d1cc0570dbea3f6dd4630d44c6486e72775d369a30aea76c119b1a7bac183"
-metafile = true
-
-[[files]]
-file = "mods/mru-1.0.19+LTS+1.21.1+neoforge.jar.pw.toml"
-hash = "0f095a8dee2858722d09a217d7cf203d2ed9dd9c5dd7a27bab2fae7681353c58"
 metafile = true
 
 [[files]]
@@ -3812,11 +3806,6 @@ metafile = true
 [[files]]
 file = "mods/sophisticatedcore-1.21.1-1.4.58.2026.jar.pw.toml"
 hash = "6379dd5bf0c81b8e6a5d567262d74f1a17716fd8e4a80765ce0c0576c8c5c967"
-metafile = true
-
-[[files]]
-file = "mods/sounds-2.4.22+lts+1.21.1-neoforge.jar.pw.toml"
-hash = "4ff85b8c01f40bccdcb2e446f2683a8df63c3b0ff089adedc09535583f4cd7a0"
 metafile = true
 
 [[files]]
