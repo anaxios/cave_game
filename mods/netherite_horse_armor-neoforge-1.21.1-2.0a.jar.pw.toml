@@ -1,8 +1,0 @@
-name = "netherite_horse_armor-neoforge-1.21.1-2.0a.jar"
-filename = "netherite_horse_armor-neoforge-1.21.1-2.0a.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/nDFVOeq7/versions/PJ7q3Y9v/netherite_horse_armor-neoforge-1.21.1-2.0a.jar"
-hash-format = "sha1"
-hash = "0bd2749b22887192fb096ff5e83f96f0180893a8"

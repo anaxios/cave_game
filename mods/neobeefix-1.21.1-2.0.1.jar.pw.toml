@@ -1,8 +1,0 @@
-name = "neobeefix-1.21.1-2.0.1.jar"
-filename = "neobeefix-1.21.1-2.0.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/DzSY371i/versions/MUOGH4UT/neobeefix-1.21.1-2.0.1.jar"
-hash-format = "sha1"
-hash = "76e263df40ebdd039e7754eda73e2fedcea1947c"

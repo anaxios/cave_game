@@ -1,8 +1,0 @@
-name = "scholar-neoforge-1.21.1-1.1.16.jar"
-filename = "scholar-neoforge-1.21.1-1.1.16.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/fX4dIQCo/versions/JwNCPaMu/scholar-neoforge-1.21.1-1.1.16.jar"
-hash-format = "sha1"
-hash = "10755b911c58d5555ea3da76e52338b210629017"

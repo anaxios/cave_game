@@ -1,8 +1,0 @@
-name = "emixx-neoforge-2.2.0.jar"
-filename = "emixx-neoforge-2.2.0.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/N9WucjHL/versions/HVSXVg1V/emixx-neoforge-2.2.0.jar"
-hash-format = "sha1"
-hash = "60339a86dd57813b2a3b6d37150d8f7f00d24c9e"

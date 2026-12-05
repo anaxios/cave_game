@@ -1,8 +1,0 @@
-name = "supplementaries-neoforge-1.21.1-3.6.8.jar"
-filename = "supplementaries-neoforge-1.21.1-3.6.8.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/Agn1kmUY/supplementaries-neoforge-1.21.1-3.6.8.jar"
-hash-format = "sha1"
-hash = "f5198ba89731d1ff3c019506dc7ca867250dbe32"

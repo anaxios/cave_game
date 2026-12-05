@@ -1,8 +1,0 @@
-name = "polytone-neoforge-1.21-3.7.1.jar"
-filename = "polytone-neoforge-1.21-3.7.1.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/3qAYkBMB/versions/PpfPNK2I/polytone-neoforge-1.21-3.7.1.jar"
-hash-format = "sha1"
-hash = "2143ff62c0855bc4fd3bdb3b98bab9c6671e621c"

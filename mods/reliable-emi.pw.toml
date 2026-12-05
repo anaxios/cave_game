@@ -1,0 +1,13 @@
+name = "Reliable EMI (REMI)"
+filename = "emixx-neoforge-2.2.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/N9WucjHL/versions/HVSXVg1V/emixx-neoforge-2.2.0.jar"
+hash-format = "sha512"
+hash = "6cab48db01b483ec624e1722630fc0b3fd430086d3b34605c7b4d9a98b171729305b68de0ae6fc6d9b9d5bb35931759acf4ca60cf9a96f43ffff18d04aa7cac3"
+
+[update]
+[update.modrinth]
+mod-id = "N9WucjHL"
+version = "HVSXVg1V"

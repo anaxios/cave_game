@@ -1,8 +1,0 @@
-name = "bellsandwhistles-0.4.7-1.21.1.jar"
-filename = "bellsandwhistles-0.4.7-1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/gJ5afkVv/versions/w0mifib8/bellsandwhistles-0.4.7-1.21.1.jar"
-hash-format = "sha1"
-hash = "85944080f8bd47dad64a8193a70662cd9ddbb200"

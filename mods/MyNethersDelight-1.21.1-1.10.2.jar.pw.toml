@@ -1,8 +1,0 @@
-name = "MyNethersDelight-1.21.1-1.10.2.jar"
-filename = "MyNethersDelight-1.21.1-1.10.2.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/O53VhQoZ/versions/qBUSJw5Z/MyNethersDelight-1.21.1-1.10.2.jar"
-hash-format = "sha1"
-hash = "d2fb0de59b66a017a1a25f23acdbe6e241b08541"

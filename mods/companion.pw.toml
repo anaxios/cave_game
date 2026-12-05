@@ -1,0 +1,13 @@
+name = "Companion 🐕"
+filename = "Companion-1.21.1-NeoForge-6.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4w0EzGRW/versions/6xRYHfEK/Companion-1.21.1-NeoForge-6.2.1.jar"
+hash-format = "sha512"
+hash = "07d0a05dbfe5eaa4add8787e97ad5c700d3675479cefec42062651ef3431388807641226191d0b5bb353524fa0c4350df8ea0909a767b6d29148c351a78ae332"
+
+[update]
+[update.modrinth]
+mod-id = "4w0EzGRW"
+version = "6xRYHfEK"

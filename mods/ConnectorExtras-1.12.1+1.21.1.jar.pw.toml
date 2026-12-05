@@ -1,8 +1,0 @@
-name = "ConnectorExtras-1.12.1+1.21.1.jar"
-filename = "ConnectorExtras-1.12.1+1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/FYpiwiBR/versions/dgLCqZyo/ConnectorExtras-1.12.1%2B1.21.1.jar"
-hash-format = "sha1"
-hash = "8ea07df55b26c8343d06df77936505a23e0d2140"

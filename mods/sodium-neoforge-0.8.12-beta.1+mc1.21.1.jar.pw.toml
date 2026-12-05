@@ -1,8 +1,0 @@
-name = "sodium-neoforge-0.8.12-beta.1+mc1.21.1.jar"
-filename = "sodium-neoforge-0.8.12-beta.1+mc1.21.1.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/AANobbMI/versions/iw5APcWy/sodium-neoforge-0.8.12-beta.1%2Bmc1.21.1.jar"
-hash-format = "sha1"
-hash = "5f24c8cf07e40581210c020b54106e175f793e85"

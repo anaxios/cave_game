@@ -1,8 +1,0 @@
-name = "lambdynamiclights-4.8.8+1.21.1.jar"
-filename = "lambdynamiclights-4.8.8+1.21.1.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/yBW8D80W/versions/IQcvNDtF/lambdynamiclights-4.8.8%2B1.21.1.jar"
-hash-format = "sha1"
-hash = "d0ab30eebffdb999c07964c5775b199792b5cf46"

@@ -1,8 +1,0 @@
-name = "explosiveenhancement-neoforge-1.21.1-1.1.2.jar"
-filename = "explosiveenhancement-neoforge-1.21.1-1.1.2.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/r0camchr/versions/XVYkZnNg/explosiveenhancement-neoforge-1.21.1-1.1.2.jar"
-hash-format = "sha1"
-hash = "fee0be3ffe494189733ceaeb7163a38b03098ea5"

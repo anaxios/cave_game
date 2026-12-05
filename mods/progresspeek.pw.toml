@@ -1,0 +1,13 @@
+name = "Progress Peek"
+filename = "progresspeek-1.0.1+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1A2XNzUB/versions/bSWpNYOt/progresspeek-1.0.1%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "bcfb75c92ee35a1b393a53d31b9d23fe276da58d8e279d429e5e6b149ee1a9e61537a560e8d1ea2b622eb7ffae6e36aa69e0fa75f320d685005f94c5b65aef70"
+
+[update]
+[update.modrinth]
+mod-id = "1A2XNzUB"
+version = "bSWpNYOt"

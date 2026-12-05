@@ -1,8 +1,0 @@
-name = "quick-pack-neoforge-1.3.2+1.21.8.jar"
-filename = "quick-pack-neoforge-1.3.2+1.21.8.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/pSISfJ4O/versions/A5J7bhL4/quick-pack-neoforge-1.3.2%2B1.21.8.jar"
-hash-format = "sha1"
-hash = "ab5b3a0b0b02005f0a92966a9df59f18fae870e0"

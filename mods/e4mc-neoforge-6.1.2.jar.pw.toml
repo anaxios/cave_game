@@ -1,8 +1,0 @@
-name = "e4mc-neoforge-6.1.2.jar"
-filename = "e4mc-neoforge-6.1.2.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/qANg5Jrr/versions/uQddXQQr/e4mc-neoforge-6.1.2.jar"
-hash-format = "sha1"
-hash = "1146ae355c716fbcd60bee90f2c3b2db129612c4"

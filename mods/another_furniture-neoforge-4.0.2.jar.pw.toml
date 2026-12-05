@@ -1,8 +1,0 @@
-name = "another_furniture-neoforge-4.0.2.jar"
-filename = "another_furniture-neoforge-4.0.2.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/ulloLmqG/versions/Q29JlZfU/another_furniture-neoforge-4.0.2.jar"
-hash-format = "sha1"
-hash = "9036bc4754f74287f94fbf0102ea0d47d394877d"

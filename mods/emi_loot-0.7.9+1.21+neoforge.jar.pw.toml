@@ -1,8 +1,0 @@
-name = "emi_loot-0.7.9+1.21+neoforge.jar"
-filename = "emi_loot-0.7.9+1.21+neoforge.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/qbbO7Jns/versions/QXkODMCT/emi_loot-0.7.9%2B1.21%2Bneoforge.jar"
-hash-format = "sha1"
-hash = "bd0326eeda721c87a29efd78f9a52f46d572392c"

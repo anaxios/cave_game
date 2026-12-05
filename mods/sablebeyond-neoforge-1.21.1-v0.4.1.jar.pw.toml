@@ -1,8 +1,0 @@
-name = "sablebeyond-neoforge-1.21.1-v0.4.1.jar"
-filename = "sablebeyond-neoforge-1.21.1-v0.4.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/PrW3B4fH/versions/JRq5Yypd/sablebeyond-neoforge-1.21.1-v0.4.1.jar"
-hash-format = "sha1"
-hash = "8dca8cace4755539a712f8d02c9f6487c745a014"

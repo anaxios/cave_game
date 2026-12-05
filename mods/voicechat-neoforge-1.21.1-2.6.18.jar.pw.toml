@@ -1,8 +1,0 @@
-name = "voicechat-neoforge-1.21.1-2.6.18.jar"
-filename = "voicechat-neoforge-1.21.1-2.6.18.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/9eGKb6K1/versions/eFhbQnrh/voicechat-neoforge-1.21.1-2.6.18.jar"
-hash-format = "sha1"
-hash = "c9e638f5c049fc143dc043c585b13e9078a3f71d"

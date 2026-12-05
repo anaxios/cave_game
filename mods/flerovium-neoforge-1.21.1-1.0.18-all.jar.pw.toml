@@ -1,8 +1,0 @@
-name = "flerovium-neoforge-1.21.1-1.0.18-all.jar"
-filename = "flerovium-neoforge-1.21.1-1.0.18-all.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/4Rh1Mobu/versions/ROADZx1W/flerovium-neoforge-1.21.1-1.0.18-all.jar"
-hash-format = "sha1"
-hash = "3d7890fa10d71a2dff2a25b19a9bc259261989e0"

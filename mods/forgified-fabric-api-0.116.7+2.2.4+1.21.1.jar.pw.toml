@@ -1,8 +1,0 @@
-name = "forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar"
-filename = "forgified-fabric-api-0.116.7+2.2.4+1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/Aqlf1Shp/versions/7nHK7hMg/forgified-fabric-api-0.116.7%2B2.2.4%2B1.21.1.jar"
-hash-format = "sha1"
-hash = "459b5f4c7297b2f7649d43137f3e5a069b69b707"

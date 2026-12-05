@@ -1,8 +1,0 @@
-name = "zume-1.2.2.jar"
-filename = "zume-1.2.2.jar"
-side = "client"
-
-[download]
-url = "https://cdn.modrinth.com/data/o6qsdrrQ/versions/Rh2ImJ86/zume-1.2.2.jar"
-hash-format = "sha1"
-hash = "cbd353ee0e2a35d122a758b9cbb26b2f54145f3f"

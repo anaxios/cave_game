@@ -1,8 +1,0 @@
-name = "ends_delight-2.6+neoforge.1.21.1.jar"
-filename = "ends_delight-2.6+neoforge.1.21.1.jar"
-side = "both"
-
-[download]
-url = "https://cdn.modrinth.com/data/yHN0njMr/versions/La8SvoPm/ends_delight-2.6%2Bneoforge.1.21.1.jar"
-hash-format = "sha1"
-hash = "be12ea8ec050d47e1774392354cd363ca4ed60fe"
