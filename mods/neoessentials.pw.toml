@@ -1,0 +1,13 @@
+name = "NeoEssentials"
+filename = "neoessentials-1.0.8-1.21.x+build.291-all.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/yiaK4SZh/versions/UnEyB1eP/neoessentials-1.0.8-1.21.x%2Bbuild.291-all.jar"
+hash-format = "sha512"
+hash = "859ad299e4d5f937d1b1ab84e45c0ff41bd4d0302403c7fe0d7ca41e7517f735f0e126b819f7305d0f19781bfedce21335f23159c5917a41fff18b15741e79d9"
+
+[update]
+[update.modrinth]
+mod-id = "yiaK4SZh"
+version = "UnEyB1eP"

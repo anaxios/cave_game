@@ -1,0 +1,18 @@
+# Ignore everything
+/*
+
+# Include selected directories and their contents
+!/mods
+!/config
+!/defaultconfigs
+!/resourcepacks
+!/shaderpacks
+!/kubejs
+!/datapacks
+
+# Include selected individual files
+!/options.txt
+
+# Additional exclusions
+*.ps1
+*.mrpack

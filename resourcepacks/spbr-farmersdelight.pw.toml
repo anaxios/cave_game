@@ -1,0 +1,13 @@
+name = "SPBR-Farmer's Delight"
+filename = "SPBR-Farmer's Delight_1.2.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kdAPiuKp/versions/5WZ5Um1Z/SPBR-Farmer%27s%20Delight_1.2.zip"
+hash-format = "sha512"
+hash = "718300904763be8004051d41ea69b57761978a992cd2dec5149777b1347b4b4f2cf39d199f3260d265aa5ac2b97af2e99b58c23f7f6926dbca472070fbbc68b9"
+
+[update]
+[update.modrinth]
+mod-id = "kdAPiuKp"
+version = "5WZ5Um1Z"

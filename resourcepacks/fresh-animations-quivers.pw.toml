@@ -1,0 +1,13 @@
+name = "Fresh Animations: Quivers"
+filename = "FA+Quivers-v2.3.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/T4pK4GiQ/versions/p6u9JdsO/FA%2BQuivers-v2.3.1.zip"
+hash-format = "sha512"
+hash = "f8ee38f03fc2c5c6dc8d1cc2ef23904bcf3abbb98a8f6a0ee2dcb872e0d05b7a0a7112c50b738360581c6c07ad787a95ad3268a7626a4093346059b903c09a2a"
+
+[update]
+[update.modrinth]
+mod-id = "T4pK4GiQ"
+version = "p6u9JdsO"
