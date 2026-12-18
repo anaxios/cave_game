@@ -1,176 +1,75 @@
+#requires -Version 7.0
+$ErrorActionPreference = 'Stop'
+$PackName = 'cave_game'
+$Folder = 'cave_game'
+$Packwiz = Join-Path $PSScriptRoot 'packwiz.exe'
 
-$ErrorActionPreference = "Stop"
-
-# ==========================================
-# Configuration
-# ==========================================
-
-$Packwiz = Join-Path $PSScriptRoot "packwiz.exe"
-$PackName = "cave_game"
-$UploadUrl = "https://share.daedalist.net/cave_game"
-$Password = $env:COPYPARTY_PASSWORD
-
-# ==========================================
-# Preflight checks
-# ==========================================
-
-Set-Location $PSScriptRoot
-
-if ([string]::IsNullOrWhiteSpace($Password)) {
-    throw "COPYPARTY_PASSWORD environment variable is not set."
+if (-not (Get-Command Share -CommandType Function -ErrorAction SilentlyContinue)) {
+    $ShareScript = Join-Path $PSScriptRoot 'Share.ps1'
+    if (Test-Path -LiteralPath $ShareScript -PathType Leaf) {
+        . $ShareScript
+    }
+}
+$ShareCommand = Get-Command Share -CommandType Function -ErrorAction SilentlyContinue
+if (!$ShareCommand -or !$ShareCommand.Parameters.ContainsKey('Folder')) {
+    throw 'Load the Share function in your profile or place Share.ps1 beside publish.ps1.'
+}
+if ([string]::IsNullOrWhiteSpace($env:COPYPARTY_PASSWORD)) {
+    throw 'Set COPYPARTY_PASSWORD before publishing. Share uses it for all four uploads.'
 }
 
-if (!(Test-Path -LiteralPath $Packwiz)) {
-    throw "Could not find packwiz.exe."
-}
-
-if (!(Test-Path -LiteralPath "pack.toml")) {
-    throw "Could not find pack.toml."
-}
-
-if (!(Get-Command curl.exe -ErrorAction SilentlyContinue)) {
-    throw "Could not find curl.exe."
-}
-
-# ==========================================
-# Read modpack version
-# ==========================================
-
-$PackToml = Get-Content "pack.toml" -Raw
-
-if ($PackToml -match '(?m)^version\s*=\s*"([^"]+)"') {
-    $Version = $Matches[1]
-} else {
-    throw "Could not determine modpack version."
-}
-
-# ==========================================
-# Generate filenames
-# ==========================================
-
-$VersionedFile = "$PackName-$Version.mrpack"
-$LatestFile = "$PackName-latest.mrpack"
-
-$VersionedModlist = "$PackName-modlist-$Version.txt"
-$LatestModlist = "$PackName-modlist-latest.txt"
-
-Write-Host ""
-Write-Host "Publishing $PackName version $Version" -ForegroundColor Cyan
-Write-Host ""
-
-# ==========================================
-# Refresh Packwiz index
-# ==========================================
-
-Write-Host "Refreshing Packwiz index..." -ForegroundColor Cyan
-
-& $Packwiz refresh
-
-if ($LASTEXITCODE -ne 0) {
-    throw "Packwiz refresh failed."
-}
-
-# ==========================================
-# Export modpack
-# ==========================================
-
-Write-Host ""
-Write-Host "Exporting $VersionedFile..." -ForegroundColor Cyan
-
-& $Packwiz mr export -o $VersionedFile
-
-if ($LASTEXITCODE -ne 0) {
-    throw "Packwiz export failed."
-}
-
-if (!(Test-Path -LiteralPath $VersionedFile)) {
-    throw "Exported modpack file not found."
-}
-
-# ==========================================
-# Generate modlist
-# ==========================================
-
-Write-Host ""
-Write-Host "Generating $VersionedModlist..." -ForegroundColor Cyan
-
-& $Packwiz list -v |
-    Out-File -FilePath $VersionedModlist -Encoding utf8
-
-if ($LASTEXITCODE -ne 0) {
-    throw "Packwiz modlist generation failed."
-}
-
-if (!(Test-Path -LiteralPath $VersionedModlist)) {
-    throw "Generated modlist file not found."
-}
-
-# ==========================================
-# Copyparty upload function
-# ==========================================
-
-function Send-Modpack {
-    param (
-        [string]$LocalFile,
-        [string]$RemoteName
-    )
-
-    $EncodedName = [uri]::EscapeDataString($RemoteName)
-    $Destination = "$UploadUrl/$EncodedName"
-
-    $CurlArgs = @(
-        "--fail"
-        "--show-error"
-        "--progress-bar"
-        "--header", "replace: 1"
-        "--header", "PW: $Password"
-        "--upload-file", $LocalFile
-        $Destination
-    )
-
-    Write-Host ""
+function Publish-PackFile {
+    param([string]$Source, [string]$RemoteName)
     Write-Host "Uploading $RemoteName..." -ForegroundColor Cyan
+    $link = & $ShareCommand -Path $Source -Folder $Folder -Name $RemoteName -Replace -ErrorAction Stop
+    $expected = "/$Folder/$RemoteName"
+    if (!$link -or [uri]::UnescapeDataString(([uri]$link).AbsolutePath) -cne $expected) {
+        throw "Expected $expected but received '$link'. Check the server's URL reuse exclusions."
+    }
+    Write-Host $link -ForegroundColor Green
+    return $link
+}
 
-    & curl.exe @CurlArgs
+Push-Location -LiteralPath $PSScriptRoot
+try {
+    foreach ($file in @($Packwiz, 'pack.toml')) {
+        if (!(Test-Path -LiteralPath $file -PathType Leaf)) { throw "Missing $file" }
+    }
+    $toml = Get-Content -LiteralPath 'pack.toml' -Raw
+    if ($toml -notmatch '(?m)^\s*version\s*=\s*"([^"]+)"') {
+        throw 'Could not determine the version from pack.toml.'
+    }
+    $Version = $Matches[1]
+    if ($Version -eq 'latest' -or $Version -match '[/\\:*?"<>|\x00-\x1f]') {
+        throw "Invalid or reserved release version: $Version"
+    }
+    $Pack = "$PackName-$Version.mrpack"
+    $List = "$PackName-modlist-$Version.txt"
 
-    if ($LASTEXITCODE -ne 0) {
-        throw "Upload failed: $RemoteName"
+    Write-Host "Publishing $PackName $Version" -ForegroundColor Cyan
+    & $Packwiz refresh
+    if ($LASTEXITCODE -ne 0) { throw 'Packwiz refresh failed.' }
+
+    & $Packwiz mr export -o $Pack
+    if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $Pack -PathType Leaf)) {
+        throw 'Packwiz export failed.'
     }
 
-    Write-Host "Uploaded successfully." -ForegroundColor Green
+    & $Packwiz list -v | Out-File -LiteralPath $List -Encoding utf8
+    if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $List -PathType Leaf)) {
+        throw 'Packwiz modlist generation failed.'
+    }
+
+    # Preserve the previous publisher's overwrite behavior for all four names.
+    $releasePack = Publish-PackFile $Pack $Pack
+    $releaseList = Publish-PackFile $List $List
+    $latestList = Publish-PackFile $List "$PackName-modlist-latest.txt"
+    $latestPack = Publish-PackFile $Pack "$PackName-latest.mrpack"
+
+    Write-Host "Published $PackName $Version" -ForegroundColor Green
+    Write-Host "Versioned release`n  $releasePack`n  $releaseList"
+    Write-Host "Latest release`n  $latestPack`n  $latestList"
 }
-
-# ==========================================
-# Upload versioned releases
-# ==========================================
-
-Send-Modpack $VersionedFile $VersionedFile
-Send-Modpack $VersionedModlist $VersionedModlist
-
-# ==========================================
-# Upload latest releases
-# ==========================================
-
-Send-Modpack $VersionedFile $LatestFile
-Send-Modpack $VersionedModlist $LatestModlist
-
-# ==========================================
-# Publication summary
-# ==========================================
-
-Write-Host ""
-Write-Host "==========================================" -ForegroundColor Green
-Write-Host " Publication complete!" -ForegroundColor Green
-Write-Host "==========================================" -ForegroundColor Green
-Write-Host ""
-Write-Host "Modpack: $PackName"
-Write-Host "Version: $Version"
-Write-Host ""
-Write-Host "Versioned release:"
-Write-Host "  $UploadUrl/$VersionedFile"
-Write-Host "  $UploadUrl/$VersionedModlist"
-Write-Host ""
-Write-Host "Latest release:"
-Write-Host "  $UploadUrl/$LatestFile"
-Write-Host "  $UploadUrl/$LatestModlist"
-Write-Host ""
+finally {
+    Pop-Location
+}
