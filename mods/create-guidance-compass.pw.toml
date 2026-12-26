@@ -1,0 +1,13 @@
+name = "Create: Guidance Compass"
+filename = "guidancecompass-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4XPxL4td/versions/3i8BNxyn/guidancecompass-1.0.0.jar"
+hash-format = "sha512"
+hash = "c5add6133321d414d388ef0e230c0dc81ac12d9d96f54bfae918874616d39231b42bad20a6273a0aaedefbdf453dfa191ff4b3d321e40c1f3e42001e9b0aaaa0"
+
+[update]
+[update.modrinth]
+mod-id = "4XPxL4td"
+version = "3i8BNxyn"
