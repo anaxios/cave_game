@@ -754,6 +754,11 @@ hash = "3b08342102beffbefd944c9da1ee079193d0d9f7cbe430bbc3582a51f693fa68"
 metafile = true
 
 [[files]]
+file = "mods/toadlib.pw.toml"
+hash = "fb3f7aff0e776639951d7e8efbf88224fdd2b65426667d59a531164794f78463"
+metafile = true
+
+[[files]]
 file = "mods/tooltipfix.pw.toml"
 hash = "0819a3bd8683aa7c2b0cadf19c875cda5dcd7de63e71be000b59ce9ee115fe30"
 metafile = true
