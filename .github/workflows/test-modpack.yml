@@ -5,6 +5,11 @@ on:
     branches: ['**']
     tags: ['v*']
   workflow_dispatch:
+    inputs:
+      publish_testing:
+        description: Replace the public testing prerelease with this branch build
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -90,6 +95,52 @@ jobs:
             ${{ runner.temp }}/pack/modlist.txt
             ${{ runner.temp }}/server.log
           retention-days: 7
+
+  testing:
+    needs: test
+    if: >-
+      (github.event_name == 'push' && github.ref == 'refs/heads/master') ||
+      (github.event_name == 'workflow_dispatch' && github.ref_type == 'branch' && inputs.publish_testing)
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: cave-game-testing-release
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: cave-game-${{ github.run_id }}
+      - name: Publish testing downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            head=$(gh api "repos/$GH_REPO/commits/master" --jq .sha)
+            if [[ "$head" != "$GITHUB_SHA" ]]; then
+              echo "Skipping superseded master build"
+              exit 0
+            fi
+          fi
+
+          test -s pack/modlist.txt
+          unzip -tq pack/cave_game.mrpack
+          cp pack/cave_game.mrpack cave_game-testing.mrpack
+          cp pack/modlist.txt cave_game-modlist-testing.txt
+          assets=(cave_game-testing.mrpack cave_game-modlist-testing.txt)
+          notes="Rolling test build from $GITHUB_REF_NAME at $GITHUB_SHA. [Workflow run]($GITHUB_SERVER_URL/$GH_REPO/actions/runs/$GITHUB_RUN_ID). Use the attached .mrpack for testing. Source archives reflect the original testing tag."
+
+          if prerelease=$(gh release view testing --json isPrerelease --jq .isPrerelease); then
+            if [[ "$prerelease" != true ]]; then
+              echo "::error::Refusing to replace a stable release"
+              exit 1
+            fi
+            gh release upload testing "${assets[@]}" --clobber
+            gh release edit testing --notes "$notes" --latest=false
+          else
+            gh release create testing "${assets[@]}" --target "$GITHUB_SHA" \
+              --title "Cave Game testing" --prerelease --latest=false --notes "$notes"
+          fi
 
   release:
     needs: test
