@@ -1,13 +1,13 @@
 name = "Ecologics"
-filename = "ecologics-1.21.1-2.3.6.jar"
+filename = "Ecologics-NeoForge-1.21.1-2.3.12.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/NCKpPR0Z/versions/ml3dpcRE/ecologics-1.21.1-2.3.6.jar"
+url = "https://cdn.modrinth.com/data/NCKpPR0Z/versions/2aCTaWD7/Ecologics-NeoForge-1.21.1-2.3.12.jar"
 hash-format = "sha512"
-hash = "2531acfb397d3d2a30a9fff0ae882f3b5c3c6801e766f565bbc23302b02317ed8911147b8a31e8605316c20d572bbb9f34227eb4b0c4e768589c08a27d123126"
+hash = "b87db8313843a91e1efbbde680d33bc34f5a11fed785aec2a21519f8167ed5dc0ab43ff524cefc51bc33eb55de17384d036bb8368ddd0fad5664d591540be438"
 
 [update]
 [update.modrinth]
 mod-id = "NCKpPR0Z"
-version = "ml3dpcRE"
+version = "2aCTaWD7"

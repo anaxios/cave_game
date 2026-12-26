@@ -1,13 +1,13 @@
 name = "Not Enough Recipe Book [NERB]"
-filename = "Not Enough Recipe Book-NEOFORGE-0.4.3+1.21.jar"
+filename = "nerb-neoforge-0.6.2.1+1.21.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bQh7xzFq/versions/8SBaRv1t/Not%20Enough%20Recipe%20Book-NEOFORGE-0.4.3%2B1.21.jar"
+url = "https://cdn.modrinth.com/data/bQh7xzFq/versions/xYoXxIVs/nerb-neoforge-0.6.2.1%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "544f83caec2e894e7422571f154bb5a470e9156d5b5b70e6352c754f1bac47ac2c055893064faae2d05ca3a8bef699343c851c925c2c1f8c3ace7de38cfd67ed"
+hash = "d3cb9bd1190d57ca1b8d831903ab43ec76a4ea9ce12edc762de5a84ea28d326e11c3b9bc7bbc470554ec0ecc051b612c764c7368eeabd0bedcd746a37bd45c26"
 
 [update]
 [update.modrinth]
 mod-id = "bQh7xzFq"
-version = "8SBaRv1t"
+version = "xYoXxIVs"

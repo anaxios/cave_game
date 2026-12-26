@@ -1,13 +1,13 @@
 name = "Smart Block Placement"
-filename = "SmartBlockPlacement-2.0.jar"
+filename = "smartblockplacement-neoforge-2.3+1.21.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/WVehudAZ/versions/OjOphpLn/SmartBlockPlacement-2.0.jar"
+url = "https://cdn.modrinth.com/data/WVehudAZ/versions/SCHNtUEI/smartblockplacement-neoforge-2.3%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "27a6156c1794ed2fc57c6277f4375385967f3a9b68c5baa5f0271f6e3ef8b94a6e7ac44600045cfbe403958a36b2da5888a71cfef75fa67180d33069ddf5db0e"
+hash = "df1cfa0f87ddb822cb9221b34094228c4c4f9f75054622cb9104eeb748cdaa9a642e21cac96f719dd34bc9a1b2bf1b814c4923a11c5f668de81ad0662dfdb6e6"
 
 [update]
 [update.modrinth]
 mod-id = "WVehudAZ"
-version = "OjOphpLn"
+version = "SCHNtUEI"
