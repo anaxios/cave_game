@@ -529,6 +529,11 @@ hash = "d4dd6e84bf81e3f13089d578c0b75e61db4d1d3b36c95c66c4b65e3a8657bc8c"
 metafile = true
 
 [[files]]
+file = "mods/no-telemetry.pw.toml"
+hash = "c5e7e0a3de03c138f587fc56dca70013978677e0cde2ad19024dc798178a49bd"
+metafile = true
+
+[[files]]
 file = "mods/not-enough-animations.pw.toml"
 hash = "e773d1924b2c43e2c2afd3e0af285162b78131cbef9cd1cca7bedd13ddfd79ee"
 metafile = true
