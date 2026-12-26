@@ -5,6 +5,11 @@ file = "config/neoessentials/worth.json"
 hash = "5e12a222d1538b3b3f073e2e080fbf2f4acbfe5e8678db5374a5036a1973b62e"
 
 [[files]]
+file = "mods/aeronautics-addition.pw.toml"
+hash = "c1938b904258f9b15a9ce93d9c7221be075f270b7c641a188b739f35d8c8f66e"
+metafile = true
+
+[[files]]
 file = "mods/aileron.pw.toml"
 hash = "00f5da2dde83147067bb416a90310f04bed15e0e907398ab6fae9ffeba86a1f5"
 metafile = true
@@ -83,6 +88,10 @@ metafile = true
 file = "mods/carry-on.pw.toml"
 hash = "0c098f4b25485f291dc218347f5076504ae6bff78debf29a4f6264b274d58a5b"
 metafile = true
+
+[[files]]
+file = "mods/cave-tuff-press-1.0.1.jar"
+hash = "93b55c12a1a698fde956bb868f585beea30e24bfb8b17ecfc4ff0795a3120682"
 
 [[files]]
 file = "mods/cerulean-advancements.pw.toml"
@@ -207,6 +216,11 @@ metafile = true
 [[files]]
 file = "mods/create-framed.pw.toml"
 hash = "38880c65a74118a7f2bd0409c33f8c0e872a1efd398298574ea42da9a4ba0be4"
+metafile = true
+
+[[files]]
+file = "mods/create-guidance-compass.pw.toml"
+hash = "ac51ae0fdb2a3a9317212acc6825a8363703385e8a4452be22d1aa4de17098bc"
 metafile = true
 
 [[files]]

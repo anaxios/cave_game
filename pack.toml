@@ -1,12 +1,12 @@
 name = "cave_game"
 author = "evil_bob"
-version = "0.5.0"
+version = "0.7.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4ff9a2389ed264dc3a32a61fe566917127d9390ac579579bf35d2d006f394245"
+hash = "bb93c431c65efe19c55251241099c602bcf288d2b3796e91730ad0e3263f0f93"
 
 [versions]
 minecraft = "1.21.1"
