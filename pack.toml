@@ -1,6 +1,6 @@
 name = "cave_game"
 author = "evil_bob"
-version = "0.7.1"
+version = "0.7.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
