@@ -3,6 +3,7 @@ name: Test modpack
 on:
   push:
     branches: ['**']
+    tags: ['v*']
   workflow_dispatch:
 
 permissions:
@@ -16,6 +17,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+          fetch-depth: 0
 
       - name: Export Modrinth pack
         run: |
@@ -26,6 +28,7 @@ jobs:
               go install github.com/packwiz/packwiz@latest
               cp -a /src /tmp/build
               cd /tmp/build
+              packwiz list -v > /out/modlist.txt
               packwiz modrinth export -o /out/cave_game.mrpack
             '
           unzip -tq "$RUNNER_TEMP/pack/cave_game.mrpack"
@@ -74,11 +77,41 @@ jobs:
             docker rm -fv cave-test
           fi
 
+      - name: Compare tagged Packwiz versions
+        if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+        run: python3 .github/release_notes.py "$GITHUB_REF_NAME" > "$RUNNER_TEMP/notes.md"
+
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: cave-game-${{ github.sha }}
+          name: cave-game-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/pack/cave_game.mrpack
+            ${{ runner.temp }}/pack/modlist.txt
+            ${{ runner.temp }}/notes.md
             ${{ runner.temp }}/server.log
           retention-days: 7
+
+  release:
+    needs: test
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: cave-game-${{ github.run_id }}
+      - name: Publish the tested pack and mod list
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version="${GITHUB_REF_NAME#v}"
+          test -s notes.md
+          test -s pack/modlist.txt
+          cp pack/cave_game.mrpack "cave_game-$version.mrpack"
+          cp pack/cave_game.mrpack cave_game-latest.mrpack
+          cp pack/modlist.txt "cave_game-modlist-$version.txt"
+          gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+            --verify-tag --title "cave_game $GITHUB_REF_NAME" --notes-file notes.md \
+            "cave_game-$version.mrpack" cave_game-latest.mrpack "cave_game-modlist-$version.txt"
