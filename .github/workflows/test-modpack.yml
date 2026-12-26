@@ -1,0 +1,84 @@
+name: Test modpack
+
+on:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Export Modrinth pack
+        run: |
+          mkdir -p "$RUNNER_TEMP/pack"
+          docker run --rm -v "$PWD:/src:ro" -v "$RUNNER_TEMP/pack:/out" \
+            golang:1-alpine sh -ec '
+              apk add --no-cache git
+              go install github.com/packwiz/packwiz@latest
+              cp -a /src /tmp/build
+              cd /tmp/build
+              packwiz modrinth export -o /out/cave_game.mrpack
+            '
+          unzip -tq "$RUNNER_TEMP/pack/cave_game.mrpack"
+
+      - name: Start Minecraft
+        run: |
+          docker run -d --name cave-test \
+            -v "$RUNNER_TEMP/pack:/packs:ro" \
+            -e EULA=TRUE -e TYPE=MODRINTH \
+            -e MODRINTH_MODPACK=/packs/cave_game.mrpack \
+            -e MEMORY=4G -e JVM_OPTS=-XX:+UseZGC \
+            itzg/minecraft-server:java21
+
+      - name: Wait for startup and one minute of health
+        timeout-minutes: 17
+        run: |
+          ready=-1
+          while (( SECONDS <= 960 )); do
+            if [[ $(docker inspect -f '{{.State.Running}}' cave-test) != true ]]; then
+              echo "::error::Minecraft exited during startup or health checks"
+              docker logs --tail 100 cave-test
+              exit 1
+            fi
+            if timeout 10 docker exec cave-test mc-health >/dev/null 2>&1; then
+              if (( ready < 0 )); then
+                ready=$SECONDS
+                echo "Server responding. Checking for 60 seconds."
+              fi
+              if (( SECONDS - ready >= 60 && ready <= 900 )); then
+                exit 0
+              fi
+            else
+              ready=-1
+            fi
+            if (( SECONDS > 900 && (ready < 0 || ready > 900) )); then break; fi
+            sleep 5
+          done
+          echo "::error::Server failed to become healthy within 15 minutes or stay healthy for 60 seconds"
+          exit 1
+
+      - name: Collect server logs and clean up
+        if: always()
+        run: |
+          if docker inspect cave-test >/dev/null 2>&1; then
+            docker logs cave-test > "$RUNNER_TEMP/server.log" 2>&1
+            docker rm -fv cave-test
+          fi
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cave-game-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/pack/cave_game.mrpack
+            ${{ runner.temp }}/server.log
+          retention-days: 7
