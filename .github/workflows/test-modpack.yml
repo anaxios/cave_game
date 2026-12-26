@@ -161,3 +161,54 @@ jobs:
           gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
             --verify-tag --title "cave_game $GITHUB_REF_NAME" --generate-notes \
             "cave_game-$version.mrpack" cave_game-latest.mrpack "cave_game-modlist-$version.txt"
+
+  modrinth:
+    needs: release
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: cave-game-${{ github.run_id }}
+      - name: Read stable GitHub release notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" \
+            --json isDraft,isPrerelease,body > release.json
+          jq -e '.isDraft == false and .isPrerelease == false' release.json
+          jq -r '.body // ""' release.json > notes.md
+
+      - name: Upload tested pack to Modrinth
+        env:
+          MODRINTH_TOKEN: ${{ secrets.modrinth }}
+          PROJECT: ilguappos-cave-game
+        run: |
+          set -euo pipefail
+          : "${MODRINTH_TOKEN:?Missing modrinth repository secret}"
+          version="${GITHUB_REF_NAME#v}"
+          file="cave_game-$version.mrpack"
+          cp pack/cave_game.mrpack "$file"
+          unzip -p "$file" modrinth.index.json > index.json
+          jq -e --arg v "$version" '.versionId == $v and .dependencies.neoforge != null' index.json
+          minecraft=$(jq -er '.dependencies.minecraft' index.json)
+
+          api=https://api.modrinth.com/v2
+          opts=(--fail-with-body --silent --show-error
+                -A "anaxios/cave_game/$version (https://github.com/$GITHUB_REPOSITORY)"
+                -H "Authorization: $MODRINTH_TOKEN")
+          project=$(curl "${opts[@]}" "$api/project/$PROJECT" |
+            jq -er --arg slug "$PROJECT" 'select(.slug == $slug and .project_type == "modpack") | .id')
+
+          jq -n --arg project "$project" --arg version "$version" \
+            --arg mc "$minecraft" --rawfile notes notes.md '{
+              project_id: $project, name: ("cave_game v" + $version),
+              version_number: $version, version_type: "release", changelog: $notes,
+              game_versions: [$mc], loaders: ["neoforge"], dependencies: [],
+              featured: false, file_parts: ["pack"], primary_file: "pack"
+            }' > metadata.json
+          curl "${opts[@]}" "$api/version" \
+            -F 'data=<metadata.json;type=application/json' -F "pack=@$file" |
+            jq -er '"Published Modrinth version " + .id'
