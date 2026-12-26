@@ -27,8 +27,13 @@ jobs:
               go install github.com/packwiz/packwiz@latest
               cp -a /src /tmp/build
               cd /tmp/build
-              packwiz list -v > /out/modlist.txt
+              packwiz refresh
               packwiz modrinth export -o /out/cave_game.mrpack
+              packwiz list -v > /out/modlist.txt || {
+                cat /out/modlist.txt >&2
+                exit 1
+              }
+              test -s /out/modlist.txt
             '
           unzip -tq "$RUNNER_TEMP/pack/cave_game.mrpack"
 
