@@ -319,6 +319,11 @@ hash = "3800b088ae155e40aeec5d082529a337c9c221476e88af324e7d5505db319636"
 metafile = true
 
 [[files]]
+file = "mods/eclipseui.pw.toml"
+hash = "6f3518ff91edcfe5af5e5b874f75859b525e70ed16cedfe44c4167d66475057c"
+metafile = true
+
+[[files]]
 file = "mods/ecologics.pw.toml"
 hash = "9679a6419ea54ea96da77b92f0a44c51980e5dbe49c1322e885fc996d6c96c01"
 metafile = true
