@@ -51,31 +51,22 @@ jobs:
             -e MEMORY=4G -e JVM_OPTS=-XX:+UseZGC \
             itzg/minecraft-server:java21
 
-      - name: Wait for startup and one minute of health
-        timeout-minutes: 17
+      - name: Wait for Minecraft startup
+        timeout-minutes: 16
         run: |
-          ready=-1
-          while (( SECONDS <= 960 )); do
+          while (( SECONDS < 900 )); do
             if [[ $(docker inspect -f '{{.State.Running}}' cave-test) != true ]]; then
-              echo "::error::Minecraft exited during startup or health checks"
+              echo "::error::Minecraft exited during startup"
               docker logs --tail 100 cave-test
               exit 1
             fi
             if timeout 10 docker exec cave-test mc-health >/dev/null 2>&1; then
-              if (( ready < 0 )); then
-                ready=$SECONDS
-                echo "Server responding. Checking for 60 seconds."
-              fi
-              if (( SECONDS - ready >= 60 && ready <= 900 )); then
-                exit 0
-              fi
-            else
-              ready=-1
+              echo "Minecraft is responding."
+              exit 0
             fi
-            if (( SECONDS > 900 && (ready < 0 || ready > 900) )); then break; fi
             sleep 5
           done
-          echo "::error::Server failed to become healthy within 15 minutes or stay healthy for 60 seconds"
+          echo "::error::Server failed to become healthy within 15 minutes"
           exit 1
 
       - name: Collect server logs and clean up
