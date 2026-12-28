@@ -183,7 +183,7 @@ jobs:
 
       - name: Upload tested pack to Modrinth
         env:
-          MODRINTH_TOKEN: ${{ secrets.modrinth }}
+          MODRINTH_TOKEN: ${{ secrets['MODRINTH'] }}
           PROJECT: evil-bobs-cave-game
         run: |
           set -euo pipefail
