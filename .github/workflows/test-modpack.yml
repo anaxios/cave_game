@@ -184,7 +184,7 @@ jobs:
       - name: Upload tested pack to Modrinth
         env:
           MODRINTH_TOKEN: ${{ secrets.modrinth }}
-          PROJECT: ilguappos-cave-game
+          PROJECT: evil-bobs-cave-game
         run: |
           set -euo pipefail
           : "${MODRINTH_TOKEN:?Missing modrinth repository secret}"
