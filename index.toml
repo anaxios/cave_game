@@ -95,6 +95,10 @@ hash = "047e87498c7b59186788d70211ab2e9951d0bf15231f7929715db3d646850f2b"
 metafile = true
 
 [[files]]
+file = "mods/cave-renewable-redstone-1.0.0.jar"
+hash = "d69438ff5f9be325be21fb152e8702408e9c2951fa21c37f306eed6b65c68edc"
+
+[[files]]
 file = "mods/cave-tuff-press-1.0.1.jar"
 hash = "93b55c12a1a698fde956bb868f585beea30e24bfb8b17ecfc4ff0795a3120682"
 
